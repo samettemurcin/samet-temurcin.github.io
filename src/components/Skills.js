@@ -4,7 +4,7 @@ const lines = [
   {
     category: 'Programming & Databases',
     skills:
-      'Python, pandas, NumPy, scikit-learn, PyTorch, TensorFlow, SQL (MySQL, PostgreSQL), MongoDB, Neo4j, Kotlin',
+      'Python, pandas, NumPy, scikit-learn, PyTorch, TensorFlow, SQL (MySQL, PostgreSQL), MongoDB, Neo4j, Kotlin, Oracle',
   },
   {
     category: 'Data Engineering',
@@ -23,12 +23,12 @@ const lines = [
   {
     category: 'Tools & Platforms',
     skills:
-      'Git, Jupyter Notebook, Excel (Advanced), OpenCV, Gradio, ML Kit, Jetpack Compose, Google Colab, Google Cloud',
+      'Git, Jupyter Notebook, Excel (Advanced), Salesforce, OpenCV, Gradio, ML Kit, Jetpack Compose, Google Colab, Google Cloud, Avante, CMM',
   },
   {
     category: 'Professional',
     skills:
-      'Problem Solving, Critical Thinking, Team Collaboration, Cross-functional Communication, Documentation, Iterative Delivery',
+      'Agile, Problem Solving, Critical Thinking, Team Collaboration, Cross-functional Communication, Documentation, Iterative Delivery',
   },
 ];
 

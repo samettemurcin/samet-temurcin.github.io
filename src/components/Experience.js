@@ -3,6 +3,17 @@ import { publicAsset } from '../publicAsset';
 
 const experiences = [
   {
+    logoSrc: publicAsset('/images/AvTechTyee.png'),
+    company: 'AvTechTyee',
+    title: 'Quality Engineering Intern',
+    date: 'July 2026 - Present | Washington, WA',
+    skills: ['CMM', 'Power BI', 'Oracle', 'Avante', 'Agile', 'Data Visualization'],
+    bullets: [
+      'Earned CMM (Coordinate Measuring Machine) operator certification through hands-on training and currently developing an automated measurement and reporting project to reduce dimensional error margins and produce to-spec golden parts for precision-machined components supplied to Boeing aerospace programs',
+      'Build Power BI dashboards using AI-assisted tools to visualize calibration and quality-inspection data from structures team inspection reports and engineering drawings, collaborating in an Agile workflow while using Avante and Oracle to cross-check production schedules and part data for dimensional-tolerance analysis',
+    ],
+  },
+  {
     logoSrc: publicAsset('/images/1772594512179.png'),
     company: 'The Benevolent Bandwidth',
     title: 'Contributor | Developer',
@@ -14,23 +25,24 @@ const experiences = [
       'Android SDK',
       'ETL',
       'Unit Testing',
+      'Open Food Facts API',
     ],
     bullets: [
       'Built an end-to-end OCR pipeline for an open-source Android ingredient scanner using ML Kit Text Recognition v2 and Kotlin, replacing a stubbed flow with live on-device inference',
       'Designed OcrEngine, OcrNormalizer, and OcrResult components following an ETL pattern; built a rules-based NOVA classifier covering 30+ ultra-processing markers',
-      'Sourced and cleaned a 400+ product dataset from Open Food Facts API with multi-language translation; wrote 9 unit tests catching 2 regressions during development',
+      'Managed data governance for a 400+ product dataset sourced from the Open Food Facts API: cleaned and validated records with multi-language auto-translation, enforced data-quality standards across classification logic, and wrote 9 unit tests that caught 2 data errors before release',
     ],
   },
   {
     logoSrc: publicAsset('/images/Miuul.png'),
     company: 'Miuul',
     title: 'Data Analyst Intern',
-    date: 'Nov 2023 - Feb 2024 | Remote',
+    date: 'Oct 2023 - Feb 2024 | Remote',
     skills: ['Python', 'SQL', 'Scikit-learn', 'Tableau', 'Machine Learning'],
     bullets: [
       'Developed ML models (logistic regression, decision trees) for churn prediction, improving retention by 15% with 85% accuracy',
+      'Built interactive Tableau dashboards for reporting and visualization, communicating analytical insights to cross-functional team members and stakeholders',
       'Analyzed customer behavior patterns using Python and SQL to inform pricing strategy and retention decisions for sales leadership',
-      'Documented model performance metrics, feature selection logic, and pipeline steps to ensure findings were reproducible and transferable across the team.',
     ],
   },
 ];

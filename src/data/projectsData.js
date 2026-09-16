@@ -64,6 +64,35 @@ export const projects = [
     tableauUrl: null,
   },
   {
+    slug: 'ecommerce-churn',
+    title: 'E-Commerce Customer Analytics & Churn Prediction Platform',
+    imagePath: '/images/projects/ecommerce-churn.png',
+    tools: ['Python', 'SQL', 'scikit-learn', 'Power BI', 'RFM Analysis'],
+    cardSummary:
+      'Prepared and cleaned large e-commerce datasets, then built churn prediction and customer lifetime value models with logistic regression and classification. Shipped Power BI dashboards for retention KPIs and at-risk segments, with recommendations tied to specific business targets.',
+    situation:
+      'E-commerce teams had customer data spread across channels, but no shared view of who was likely to churn, which segments were valuable, or which retention actions were actually working.',
+    task: 'Turn messy transactional data into churn, lifetime-value, and RFM views that a team could use to target at-risk customers and track retention.',
+    action:
+      'Prepared and cleaned large e-commerce datasets in Python and SQL. Built churn prediction and customer lifetime value models using logistic regression and classification in scikit-learn, and layered RFM analysis to segment customers by recency, frequency, and monetary value. Built Power BI dashboards reporting retention KPIs and at-risk segment trends, then wrote actionable recommendations tied to specific business targets across multiple customer channels.',
+    result:
+      'The models identified key churn drivers with 85% accuracy and supported a 15% improvement in retention. Dashboards made at-risk segments and channel-level KPI trends visible to stakeholders without another round of ad-hoc analysis.',
+    metrics: '85% churn-model accuracy | 15% retention lift | RFM + CLV | Power BI retention KPIs',
+    overview:
+      'An end-to-end customer analytics platform that turns e-commerce transaction data into churn risk, customer lifetime value, and RFM segments. The output is a set of models plus Power BI dashboards that show retention KPIs and at-risk trends across channels.',
+    problem:
+      'Retention work was happening in separate reports and spreadsheets. Teams could see that customers were leaving, but they did not have a shared, current view of who was at risk, which segments were worth saving, or which channel-level actions were moving the numbers.',
+    approach:
+      'I cleaned and structured large e-commerce datasets in Python and SQL so the same customer could be tracked across channels. I then built churn prediction and customer lifetime value models with logistic regression and classification in scikit-learn, and used RFM analysis to group customers by recency, frequency, and monetary value.\n\nThose outputs fed Power BI dashboards covering retention KPIs and at-risk segment trends. Each dashboard view was tied to a recommendation a team could actually act on, rather than a generic summary of the data.',
+    results:
+      'The classification models reached 85% accuracy on churn drivers and helped improve retention by 15%. Stakeholders could see at-risk segments and channel-level KPI movement in Power BI instead of waiting on a new analysis each time the question changed.',
+    metricsLine: '85% churn-model accuracy | 15% retention lift | RFM + CLV | Power BI retention KPIs',
+    githubUrl: null,
+    liveDemoUrl: null,
+    liveDemoLabel: null,
+    tableauUrl: null,
+  },
+  {
     slug: 'image-to-text',
     title: 'Image-to-Text Generation with Vision Transformers',
     imagePath: '/images/projects/Image-to-Text Generation with Vision Transformers.png',
@@ -157,7 +186,7 @@ export const projects = [
     slug: 'housing-market',
     title: 'U.S. Housing Market Trends Analysis (2005\u20132025)',
     imagePath: '/images/projects/U.S. Housing Market Trends Analysis (2005\u20132025).png',
-    tools: ['Python', 'pandas', 'Tableau', 'ARIMA', 'Time Series Analysis'],
+    tools: ['Python', 'pandas', 'Excel', 'Tableau', 'ARIMA', 'Time Series Analysis'],
     cardSummary:
       'Built a 20-year longitudinal analysis of U.S. home prices, mortgage rates, and sales volumes using FRED and Census data. Quantified a 45% drop in new home sales after Fed rate increases and compared 2008 vs. 2020 crisis recovery patterns.',
     situation:
